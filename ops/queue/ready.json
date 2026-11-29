@@ -304,6 +304,23 @@
       "slot": "20261128-1920-shop",
       "dryRunPassedAt": "2026-11-28T10:38:55.276Z",
       "dryRunReceipt": "rebuild-202610/_ops/game-publisher/runs/2026-11-28T10-38-55-276Z-dryrun.json"
+    },
+    {
+      "slug": "ultimate-bluetooth-windows-receiver-not-bluetooth-check",
+      "program": "amazon",
+      "product": "8BitDo Ultimate Bluetooth Controller with Charging Dock",
+      "variant": "Black / Ultimate Controller / original Ultimate Bluetooth, not Ultimate 2 Bluetooth",
+      "asin": "B0B9BGJVLL",
+      "source": "https://www.8bitdo.com/ultimate-bluetooth-controller/",
+      "file": "ops/queue/ultimate-bluetooth-windows-receiver-not-bluetooth-check.md",
+      "image": "ops/queue/images/ultimate-bluetooth-windows-receiver-not-bluetooth-check/cover.png",
+      "imageRights": "own diagram",
+      "factsObserved": "2026-11-29T04:07:21.811Z/2026-11-29T04:07:21.811Z",
+      "published": false,
+      "creatorSessionId": "XBJk5zZdPZFf6ShC",
+      "slot": "20261129-1300-shop",
+      "dryRunPassedAt": "2026-11-29T04:25:59.445Z",
+      "dryRunReceipt": "rebuild-202610/_ops/game-publisher/runs/2026-11-29T04-25-59-445Z-dryrun.json"
     }
   ],
   "blocked": [

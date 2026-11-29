@@ -1,0 +1,30 @@
+{
+  "images": [
+    {
+      "file": "cover.png",
+      "kind": "columns",
+      "kicker": "GAMEDEALWAVE / BUYING CHECK",
+      "title": "Bluetooth in the name is not every mode",
+      "columns": [
+        {
+          "title": "Plan for Windows",
+          "accent": true,
+          "items": [
+            "Included 2.4GHz receiver",
+            "USB cable connection",
+            "Do not assume Bluetooth support"
+          ]
+        },
+        {
+          "title": "Match this version",
+          "items": [
+            "Original Ultimate Bluetooth",
+            "Black, with charging dock",
+            "Not Ultimate 2 Bluetooth"
+          ]
+        }
+      ],
+      "foot": "Maker specifications, read 2026-11-29 · GameDealWave diagram"
+    }
+  ]
+}
