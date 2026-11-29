@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T10:05:28+09:00",
+  "updated": "2026-11-29T17:05:28+09:00",
   "note": "Prepared manuscripts only. Not published. Each needs: program enabled with real id in src/data/affiliates.json, exact-variant listing check, issued affiliate URL replacing AFFILIATE_URL_PENDING, link-check evidence file, publish time, image copied from ops/queue/images/<slug>/cover.png to public/images/picks/<slug>/cover.png, then the normal gate/publish path.",
   "items": [
     {
@@ -265,11 +265,15 @@
       "image": "ops/queue/images/ultimate2c-wireless-mint-windows-bluetooth-check/cover.png",
       "imageRights": "own diagram",
       "factsObserved": "2026-11-27T10:28:07.304Z/2026-11-27T10:28:07.304Z",
-      "published": false,
+      "published": true,
       "creatorSessionId": "eKQADbA5pZWqaBGa",
       "slot": "20261127-1920-shop",
       "dryRunPassedAt": "2026-11-27T10:48:08.789Z",
-      "dryRunReceipt": "rebuild-202610/_ops/game-publisher/runs/2026-11-27T10-48-08-789Z-dryrun.json"
+      "dryRunReceipt": "rebuild-202610/_ops/game-publisher/runs/2026-11-27T10-48-08-789Z-dryrun.json",
+      "publishedAt": "2026-11-29T17:05:28+09:00",
+      "liveUrl": "https://gamedealwave.online/picks/ultimate2c-wireless-mint-windows-bluetooth-check/",
+      "linkPending": false,
+      "programEnabled": true
     },
     {
       "slug": "gamesir-g7se-white-wired-back-button-lock-check",
