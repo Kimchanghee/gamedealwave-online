@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T10:05:26+09:00",
+  "updated": "2026-11-30T17:05:06+09:00",
   "note": "Prepared manuscripts only. Not published. Each needs: program enabled with real id in src/data/affiliates.json, exact-variant listing check, issued affiliate URL replacing AFFILIATE_URL_PENDING, link-check evidence file, publish time, image copied from ops/queue/images/<slug>/cover.png to public/images/picks/<slug>/cover.png, then the normal gate/publish path.",
   "items": [
     {
@@ -307,11 +307,15 @@
       "image": "ops/queue/images/gamesir-cyclone-2-black-xbox-playstation-switch-2-support-check/cover.png",
       "imageRights": "own diagram",
       "factsObserved": "2026-11-28T10:26:52.131Z/2026-11-28T10:26:52.131Z",
-      "published": false,
+      "published": true,
       "creatorSessionId": "ClaudeTakeover1920S",
       "slot": "20261128-1920-shop",
       "dryRunPassedAt": "2026-11-28T10:38:55.276Z",
-      "dryRunReceipt": "rebuild-202610/_ops/game-publisher/runs/2026-11-28T10-38-55-276Z-dryrun.json"
+      "dryRunReceipt": "rebuild-202610/_ops/game-publisher/runs/2026-11-28T10-38-55-276Z-dryrun.json",
+      "publishedAt": "2026-11-30T17:05:06+09:00",
+      "liveUrl": "https://gamedealwave.online/picks/gamesir-cyclone-2-black-xbox-playstation-switch-2-support-check/",
+      "linkPending": false,
+      "programEnabled": true
     },
     {
       "slug": "ultimate-bluetooth-windows-receiver-not-bluetooth-check",
