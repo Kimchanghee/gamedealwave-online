@@ -1,0 +1,30 @@
+{
+  "images": [
+    {
+      "file": "cover.png",
+      "kind": "columns",
+      "kicker": "GAMEDEALWAVE / BUYING CHECK",
+      "title": "One dock, two controllers, own power",
+      "columns": [
+        {
+          "title": "PlayStation lists",
+          "accent": true,
+          "items": [
+            "DualSense and DualSense Edge",
+            "Up to two controllers at once",
+            "AC adapter in the box"
+          ]
+        },
+        {
+          "title": "Before choosing",
+          "items": [
+            "Controllers sold separately",
+            "About 3 hours from empty",
+            "No PS4 controller listed"
+          ]
+        }
+      ],
+      "foot": "Maker specifications, read 2026-11-30 · GameDealWave diagram"
+    }
+  ]
+}

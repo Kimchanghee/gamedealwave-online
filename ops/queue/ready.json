@@ -333,6 +333,22 @@
       "slot": "20261129-1300-shop",
       "dryRunPassedAt": "2026-11-29T04:25:59.445Z",
       "dryRunReceipt": "rebuild-202610/_ops/game-publisher/runs/2026-11-29T04-25-59-445Z-dryrun.json"
+    },
+    {
+      "slug": "dualsense-charging-station-edge-two-controllers-check",
+      "program": "amazon",
+      "product": "PlayStation DualSense Charging Station",
+      "variant": "PlayStation 5 / two-controller click-in station",
+      "asin": "B08FC6Y4VG",
+      "source": "https://www.playstation.com/en-gb/accessories/dualsense-charging-station",
+      "file": "ops/queue/dualsense-charging-station-edge-two-controllers-check.md",
+      "image": "ops/queue/images/dualsense-charging-station-edge-two-controllers-check/cover.png",
+      "imageRights": "own diagram",
+      "factsObserved": "2026-11-30T10:27:54.806Z/2026-11-30T10:27:54.806Z",
+      "published": false,
+      "slot": "20261130-1920-shop",
+      "dryRunPassedAt": "2026-11-30T10:38:41.983Z",
+      "dryRunReceipt": "rebuild-202610/_ops/game-publisher/runs/2026-11-30T10-38-41-983Z-dryrun.json"
     }
   ],
   "blocked": [
