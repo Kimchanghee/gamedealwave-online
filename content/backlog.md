@@ -57,3 +57,7 @@ Picks (hourly commerce posts) are written only from `ops/POSTING-RULES.md` and n
 | ultimate-bluetooth-windows-receiver-not-bluetooth-check | pick | queued | Ultimate Bluetooth: Is Every Mode for Windows Gaming? | SHOP 2026-11-29 13:00; inspected own diagram; exact native ASIN; not published |
 
 | dualsense-charging-station-edge-two-controllers-check | pick | queued | DualSense Charging Station: Does It Charge the Edge? | SHOP 2026-11-30 19:20; inspected own diagram; exact native ASIN; not published |
+
+| ps5-media-remote-tv-ir-volume-battery-check | pick | queued | PS5 Media Remote: Does It Control TV Power and Volume? | SHOP 2026-12-01 13:00 (owner gemini); inspected own diagram; exact native ASIN B08FC5R4KV; buy-now; dry-run passed |
+
+| sandisk-256gb-switch-microsdxc-switch2-compat-check | pick | queued | SanDisk 256GB Switch microSDXC: Does It Fit Switch 2? | SHOP 2026-12-01 13:00 (owner gemini); inspected own diagram; exact native ASIN B07QD6R5L7; buy-now; dry-run passed |

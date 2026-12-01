@@ -1,0 +1,30 @@
+{
+  "images": [
+    {
+      "file": "cover.png",
+      "kind": "columns",
+      "kicker": "GAMEDEALWAVE / BUYING CHECK",
+      "title": "Bluetooth for PS5, infrared for your TV",
+      "columns": [
+        {
+          "title": "Console & TV jobs",
+          "accent": true,
+          "items": [
+            "Bluetooth wakes & navigates PS5",
+            "IR blaster adjusts compatible TVs",
+            "Tactile dots on Play/Pause & Vol+"
+          ]
+        },
+        {
+          "title": "Before buying",
+          "items": [
+            "Uses 2x AA batteries (not USB-C)",
+            "IR needs direct TV line of sight",
+            "4 fixed streaming shortcut keys"
+          ]
+        }
+      ],
+      "foot": "Maker specifications, read 2026-12-01 · GameDealWave diagram"
+    }
+  ]
+}

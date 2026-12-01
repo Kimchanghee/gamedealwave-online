@@ -1,0 +1,30 @@
+{
+  "images": [
+    {
+      "file": "cover.png",
+      "kind": "columns",
+      "kicker": "GAMEDEALWAVE / BUYING CHECK",
+      "title": "Switch 1 UHS-I card, not Switch 2 Express",
+      "columns": [
+        {
+          "title": "Works with",
+          "accent": true,
+          "items": [
+            "Nintendo Switch & Switch OLED",
+            "Nintendo Switch Lite",
+            "UHS-I up to 100 MB/s read"
+          ]
+        },
+        {
+          "title": "Check before buying",
+          "items": [
+            "NOT for Nintendo Switch 2 games",
+            "Switch 2 requires microSD Express",
+            "Saves stay in internal memory"
+          ]
+        }
+      ],
+      "foot": "Maker specifications, read 2026-12-01 · GameDealWave diagram"
+    }
+  ]
+}
