@@ -1,0 +1,30 @@
+{
+  "images": [
+    {
+      "file": "cover.png",
+      "kind": "columns",
+      "kicker": "GAMEDEALWAVE / BUYING CHECK",
+      "title": "Fits USB-C Xbox pads, uses original door",
+      "columns": [
+        {
+          "title": "Included & specs",
+          "accent": true,
+          "items": [
+            "Official battery pack + 9ft USB-C cable",
+            "Recharges under 4 hrs while playing",
+            "Fits flush under original back cover"
+          ]
+        },
+        {
+          "title": "Won't fit",
+          "items": [
+            "Older Micro-USB Xbox One pads",
+            "Xbox Elite Series 2 (sealed battery)",
+            "Third-party pads without AA bay pins"
+          ]
+        }
+      ],
+      "foot": "Maker specifications, read 2026-12-01 · GameDealWave diagram"
+    }
+  ]
+}

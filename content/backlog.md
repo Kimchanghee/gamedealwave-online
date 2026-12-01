@@ -61,3 +61,5 @@ Picks (hourly commerce posts) are written only from `ops/POSTING-RULES.md` and n
 | ps5-media-remote-tv-ir-volume-battery-check | pick | queued | PS5 Media Remote: Does It Control TV Power and Volume? | SHOP 2026-12-01 13:00 (owner gemini); inspected own diagram; exact native ASIN B08FC5R4KV; buy-now; dry-run passed |
 
 | sandisk-256gb-switch-microsdxc-switch2-compat-check | pick | queued | SanDisk 256GB Switch microSDXC: Does It Fit Switch 2? | SHOP 2026-12-01 13:00 (owner gemini); inspected own diagram; exact native ASIN B07QD6R5L7; buy-now; dry-run passed |
+
+| xbox-rechargeable-battery-usbc-controller-compat-check | pick | queued | Xbox Rechargeable Battery + USB-C: Which Pads Fit It? | SHOP 2026-12-01 19:20 (owner gemini); inspected own diagram; exact native ASIN B08DFB4889; buy-now; dry-run passed |

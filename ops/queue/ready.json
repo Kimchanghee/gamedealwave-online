@@ -393,6 +393,24 @@
       "productTier": "buy-now",
       "dryRunPassedAt": "2026-12-01T04:21:17.511Z",
       "dryRunReceipt": "rebuild-202610/_ops/game-publisher/runs/2026-12-01T04-21-17-511Z-dryrun.json"
+    },
+    {
+      "slug": "xbox-rechargeable-battery-usbc-controller-compat-check",
+      "program": "amazon",
+      "product": "Xbox Rechargeable Battery + USB-C® Cable",
+      "variant": "Official Microsoft Kit (SXW-00001) / Battery Pack + 9ft USB-C Cable",
+      "asin": "B08DFB4889",
+      "source": "https://www.xbox.com/en-US/accessories/batteries-chargers/play-and-charge-kit",
+      "file": "ops/queue/xbox-rechargeable-battery-usbc-controller-compat-check.md",
+      "image": "ops/queue/images/xbox-rechargeable-battery-usbc-controller-compat-check/cover.png",
+      "imageRights": "own diagram",
+      "factsObserved": "2026-12-01T10:25:36.694Z/2026-12-01T10:25:36.694Z",
+      "published": false,
+      "slot": "20261201-1920-shop",
+      "owner": "gemini",
+      "productTier": "buy-now",
+      "dryRunPassedAt": "2026-12-01T10:32:31.331Z",
+      "dryRunReceipt": "rebuild-202610/_ops/game-publisher/runs/2026-12-01T10-32-31-331Z-dryrun.json"
     }
   ],
   "blocked": [
