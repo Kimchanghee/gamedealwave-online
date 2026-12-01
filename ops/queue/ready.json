@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T17:05:06+09:00",
+  "updated": "2026-12-01T10:05:00+09:00",
   "note": "Prepared manuscripts only. Not published. Each needs: program enabled with real id in src/data/affiliates.json, exact-variant listing check, issued affiliate URL replacing AFFILIATE_URL_PENDING, link-check evidence file, publish time, image copied from ops/queue/images/<slug>/cover.png to public/images/picks/<slug>/cover.png, then the normal gate/publish path.",
   "items": [
     {
@@ -328,11 +328,15 @@
       "image": "ops/queue/images/ultimate-bluetooth-windows-receiver-not-bluetooth-check/cover.png",
       "imageRights": "own diagram",
       "factsObserved": "2026-11-29T04:07:21.811Z/2026-11-29T04:07:21.811Z",
-      "published": false,
+      "published": true,
       "creatorSessionId": "XBJk5zZdPZFf6ShC",
       "slot": "20261129-1300-shop",
       "dryRunPassedAt": "2026-11-29T04:25:59.445Z",
-      "dryRunReceipt": "rebuild-202610/_ops/game-publisher/runs/2026-11-29T04-25-59-445Z-dryrun.json"
+      "dryRunReceipt": "rebuild-202610/_ops/game-publisher/runs/2026-11-29T04-25-59-445Z-dryrun.json",
+      "publishedAt": "2026-12-01T10:05:00+09:00",
+      "liveUrl": "https://gamedealwave.online/picks/ultimate-bluetooth-windows-receiver-not-bluetooth-check/",
+      "linkPending": false,
+      "programEnabled": true
     },
     {
       "slug": "dualsense-charging-station-edge-two-controllers-check",
