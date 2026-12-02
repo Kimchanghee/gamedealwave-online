@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T17:05:33+09:00",
+  "updated": "2026-12-02T10:05:47+09:00",
   "note": "Prepared manuscripts only. Not published. Each needs: program enabled with real id in src/data/affiliates.json, exact-variant listing check, issued affiliate URL replacing AFFILIATE_URL_PENDING, link-check evidence file, publish time, image copied from ops/queue/images/<slug>/cover.png to public/images/picks/<slug>/cover.png, then the normal gate/publish path.",
   "items": [
     {
@@ -369,12 +369,16 @@
       "image": "ops/queue/images/ps5-media-remote-tv-ir-volume-battery-check/cover.png",
       "imageRights": "own diagram",
       "factsObserved": "2026-12-01T04:10:04.366Z/2026-12-01T04:10:04.366Z",
-      "published": false,
+      "published": true,
       "slot": "20261201-1300-shop",
       "owner": "gemini",
       "productTier": "buy-now",
       "dryRunPassedAt": "2026-12-01T04:21:12.883Z",
-      "dryRunReceipt": "rebuild-202610/_ops/game-publisher/runs/2026-12-01T04-21-12-883Z-dryrun.json"
+      "dryRunReceipt": "rebuild-202610/_ops/game-publisher/runs/2026-12-01T04-21-12-883Z-dryrun.json",
+      "publishedAt": "2026-12-02T10:05:47+09:00",
+      "liveUrl": "https://gamedealwave.online/picks/ps5-media-remote-tv-ir-volume-battery-check/",
+      "linkPending": false,
+      "programEnabled": true
     },
     {
       "slug": "sandisk-256gb-switch-microsdxc-switch2-compat-check",
