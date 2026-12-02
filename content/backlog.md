@@ -63,3 +63,7 @@ Picks (hourly commerce posts) are written only from `ops/POSTING-RULES.md` and n
 | sandisk-256gb-switch-microsdxc-switch2-compat-check | pick | queued | SanDisk 256GB Switch microSDXC: Does It Fit Switch 2? | SHOP 2026-12-01 13:00 (owner gemini); inspected own diagram; exact native ASIN B07QD6R5L7; buy-now; dry-run passed |
 
 | xbox-rechargeable-battery-usbc-controller-compat-check | pick | queued | Xbox Rechargeable Battery + USB-C: Which Pads Fit It? | SHOP 2026-12-01 19:20 (owner gemini); inspected own diagram; exact native ASIN B08DFB4889; buy-now; dry-run passed |
+
+| hori-split-pad-pro-daemon-x-machina-handheld-limits-check | pick | queued | HORI Split Pad Pro: Wireless Play or Handheld Rail Only? | SHOP 2026-12-02 13:00 (owner gemini); inspected own diagram; exact native ASIN B07T5QKKVP; core; dry-run passed |
+
+| powera-dual-charging-station-xbox-white-doors-elite-check | pick | queued | PowerA Dual Charging Station Xbox: Doors and Elite 2 Fit? | SHOP 2026-12-02 13:00 (owner gemini); inspected own diagram; exact native ASIN B08J8992SD; core; dry-run passed |

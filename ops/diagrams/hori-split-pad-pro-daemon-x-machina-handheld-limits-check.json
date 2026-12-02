@@ -1,0 +1,30 @@
+{
+  "images": [
+    {
+      "file": "cover.png",
+      "kind": "columns",
+      "kicker": "GAMEDEALWAVE / BUYING CHECK",
+      "title": "Full-size handheld grips, no wireless play",
+      "columns": [
+        {
+          "title": "Handheld strengths",
+          "accent": true,
+          "items": [
+            "Full-size sticks, D-pad & sculpted grips",
+            "Assignable rear triggers + Turbo mode",
+            "Nintendo-licensed Switch & OLED rail fit"
+          ]
+        },
+        {
+          "title": "Features omitted",
+          "items": [
+            "Handheld rail only; no wireless mode",
+            "No battery, HD Rumble, gyro or NFC",
+            "Too wide for standard Joy-Con cases"
+          ]
+        }
+      ],
+      "foot": "Maker specifications, read 2026-12-02 · GameDealWave diagram"
+    }
+  ]
+}

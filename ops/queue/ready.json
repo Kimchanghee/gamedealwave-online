@@ -415,6 +415,42 @@
       "productTier": "buy-now",
       "dryRunPassedAt": "2026-12-01T10:32:31.331Z",
       "dryRunReceipt": "rebuild-202610/_ops/game-publisher/runs/2026-12-01T10-32-31-331Z-dryrun.json"
+    },
+    {
+      "slug": "hori-split-pad-pro-daemon-x-machina-handheld-limits-check",
+      "program": "amazon",
+      "product": "Nintendo Switch Bluetooth Split Pad Pro (Daemon X Machina Edition) Ergonomic Controller for Handheld Mode - Officially Licensed By Nintendo",
+      "variant": "Daemon X Machina Edition / Handheld Mode Only (Switch & Switch OLED)",
+      "asin": "B07T5QKKVP",
+      "source": "https://stores.horiusa.com/split-pad-pro-for-nintendo-switch/",
+      "file": "ops/queue/hori-split-pad-pro-daemon-x-machina-handheld-limits-check.md",
+      "image": "ops/queue/images/hori-split-pad-pro-daemon-x-machina-handheld-limits-check/cover.png",
+      "imageRights": "own diagram",
+      "factsObserved": "2026-12-02T04:24:48.626Z/2026-12-02T04:24:48.626Z",
+      "published": false,
+      "slot": "20261202-1300-shop",
+      "owner": "gemini",
+      "productTier": "core",
+      "dryRunPassedAt": "2026-12-02T04:31:04.277Z",
+      "dryRunReceipt": "rebuild-202610/_ops/game-publisher/runs/2026-12-02T04-31-04-277Z-dryrun.json"
+    },
+    {
+      "slug": "powera-dual-charging-station-xbox-white-doors-elite-check",
+      "program": "amazon",
+      "product": "PowerA Dual Charging Station for Xbox Series X|S - White",
+      "variant": "White / Dual Dock + 2x 1100mAh Batteries + 4 Battery Doors + AC Adapter",
+      "asin": "B08J8992SD",
+      "source": "https://www.powera.com/p/xbox/xbox-series-xs/charging/dual-charging-station-for-xbox-white-1519352-01/",
+      "file": "ops/queue/powera-dual-charging-station-xbox-white-doors-elite-check.md",
+      "image": "ops/queue/images/powera-dual-charging-station-xbox-white-doors-elite-check/cover.png",
+      "imageRights": "own diagram",
+      "factsObserved": "2026-12-02T04:24:57.293Z/2026-12-02T04:24:57.293Z",
+      "published": false,
+      "slot": "20261202-1300-shop",
+      "owner": "gemini",
+      "productTier": "core",
+      "dryRunPassedAt": "2026-12-02T04:31:15.290Z",
+      "dryRunReceipt": "rebuild-202610/_ops/game-publisher/runs/2026-12-02T04-31-15-290Z-dryrun.json"
     }
   ],
   "blocked": [

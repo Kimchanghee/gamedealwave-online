@@ -1,0 +1,30 @@
+{
+  "images": [
+    {
+      "file": "cover.png",
+      "kind": "columns",
+      "kicker": "GAMEDEALWAVE / BUYING CHECK",
+      "title": "Two Xbox pads via AC, custom doors required",
+      "columns": [
+        {
+          "title": "Included in box",
+          "accent": true,
+          "items": [
+            "Dual snap-down dock + AC wall adapter",
+            "Two 1100mAh NiMH rechargeable packs",
+            "4 doors: 2 Xbox Series X|S, 2 Xbox One"
+          ]
+        },
+        {
+          "title": "Limits to check",
+          "items": [
+            "Does not fit Xbox Elite Series 2 pads",
+            "Needs included slotted battery doors",
+            "Cannot charge via standard AA cells"
+          ]
+        }
+      ],
+      "foot": "Maker specifications, read 2026-12-02 · GameDealWave diagram"
+    }
+  ]
+}
