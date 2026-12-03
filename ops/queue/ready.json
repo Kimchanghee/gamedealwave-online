@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T17:05:31+09:00",
+  "updated": "2026-12-03T10:05:32+09:00",
   "note": "Prepared manuscripts only. Not published. Each needs: program enabled with real id in src/data/affiliates.json, exact-variant listing check, issued affiliate URL replacing AFFILIATE_URL_PENDING, link-check evidence file, publish time, image copied from ops/queue/images/<slug>/cover.png to public/images/picks/<slug>/cover.png, then the normal gate/publish path.",
   "items": [
     {
@@ -413,12 +413,16 @@
       "image": "ops/queue/images/xbox-rechargeable-battery-usbc-controller-compat-check/cover.png",
       "imageRights": "own diagram",
       "factsObserved": "2026-12-01T10:25:36.694Z/2026-12-01T10:25:36.694Z",
-      "published": false,
+      "published": true,
       "slot": "20261201-1920-shop",
       "owner": "gemini",
       "productTier": "buy-now",
       "dryRunPassedAt": "2026-12-01T10:32:31.331Z",
-      "dryRunReceipt": "rebuild-202610/_ops/game-publisher/runs/2026-12-01T10-32-31-331Z-dryrun.json"
+      "dryRunReceipt": "rebuild-202610/_ops/game-publisher/runs/2026-12-01T10-32-31-331Z-dryrun.json",
+      "publishedAt": "2026-12-03T10:05:32+09:00",
+      "liveUrl": "https://gamedealwave.online/picks/xbox-rechargeable-battery-usbc-controller-compat-check/",
+      "linkPending": false,
+      "programEnabled": true
     },
     {
       "slug": "hori-split-pad-pro-daemon-x-machina-handheld-limits-check",
