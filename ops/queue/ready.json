@@ -474,7 +474,9 @@
       "published": false,
       "slot": "20261203-1300-shop",
       "owner": "claude",
-      "productTier": "buy-now"
+      "productTier": "buy-now",
+      "dryRunPassedAt": "2026-12-03T04:31:00.219Z",
+      "dryRunReceipt": "rebuild-202610/_ops/game-publisher/runs/2026-12-03T04-31-00-219Z-dryrun.json"
     }
   ],
   "blocked": [
