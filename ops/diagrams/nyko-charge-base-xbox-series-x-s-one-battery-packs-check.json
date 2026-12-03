@@ -1,0 +1,30 @@
+{
+  "images": [
+    {
+      "file": "cover.png",
+      "kind": "columns",
+      "kicker": "GAMEDEALWAVE / BUYING CHECK",
+      "title": "Nyko dual dock for two Xbox controllers",
+      "columns": [
+        {
+          "title": "Listed contents",
+          "accent": true,
+          "items": [
+            "Two drop-and-charge cradles",
+            "LED charging indicators",
+            "Rechargeable battery packs"
+          ]
+        },
+        {
+          "title": "Check on listing",
+          "items": [
+            "Xbox Series X and S or One only",
+            "Battery covers and USB cable",
+            "No specialty controller claim"
+          ]
+        }
+      ],
+      "foot": "Maker page and listing, read 2026-12-03 \u00b7 GameDealWave diagram"
+    }
+  ]
+}

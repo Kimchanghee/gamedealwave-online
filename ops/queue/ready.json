@@ -459,6 +459,22 @@
       "productTier": "core",
       "dryRunPassedAt": "2026-12-02T04:31:15.290Z",
       "dryRunReceipt": "rebuild-202610/_ops/game-publisher/runs/2026-12-02T04-31-15-290Z-dryrun.json"
+    },
+    {
+      "slug": "nyko-charge-base-xbox-series-x-s-one-battery-packs-check",
+      "program": "amazon",
+      "product": "Nyko Charging Station for Xbox Series X|S & Charge Base for 2 Controllers",
+      "variant": "Dual charge base / rechargeable battery packs / LED indicators / USB-C cable",
+      "asin": "B08N9KYV71",
+      "source": "https://nyko.com/products/charge-base-for-xbox-one-xbox-series-x",
+      "file": "ops/queue/nyko-charge-base-xbox-series-x-s-one-battery-packs-check.md",
+      "image": "ops/queue/images/nyko-charge-base-xbox-series-x-s-one-battery-packs-check/cover.png",
+      "imageRights": "own diagram",
+      "factsObserved": "2026-12-03T04:22:00.000Z/2026-12-03T04:25:00.000Z",
+      "published": false,
+      "slot": "20261203-1300-shop",
+      "owner": "claude",
+      "productTier": "buy-now"
     }
   ],
   "blocked": [
