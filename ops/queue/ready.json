@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T10:05:32+09:00",
+  "updated": "2026-12-03T17:05:29+09:00",
   "note": "Prepared manuscripts only. Not published. Each needs: program enabled with real id in src/data/affiliates.json, exact-variant listing check, issued affiliate URL replacing AFFILIATE_URL_PENDING, link-check evidence file, publish time, image copied from ops/queue/images/<slug>/cover.png to public/images/picks/<slug>/cover.png, then the normal gate/publish path.",
   "items": [
     {
@@ -435,12 +435,16 @@
       "image": "ops/queue/images/hori-split-pad-pro-daemon-x-machina-handheld-limits-check/cover.png",
       "imageRights": "own diagram",
       "factsObserved": "2026-12-02T04:24:48.626Z/2026-12-02T04:24:48.626Z",
-      "published": false,
+      "published": true,
       "slot": "20261202-1300-shop",
       "owner": "gemini",
       "productTier": "core",
       "dryRunPassedAt": "2026-12-02T04:31:04.277Z",
-      "dryRunReceipt": "rebuild-202610/_ops/game-publisher/runs/2026-12-02T04-31-04-277Z-dryrun.json"
+      "dryRunReceipt": "rebuild-202610/_ops/game-publisher/runs/2026-12-02T04-31-04-277Z-dryrun.json",
+      "publishedAt": "2026-12-03T17:05:29+09:00",
+      "liveUrl": "https://gamedealwave.online/picks/hori-split-pad-pro-daemon-x-machina-handheld-limits-check/",
+      "linkPending": false,
+      "programEnabled": true
     },
     {
       "slug": "powera-dual-charging-station-xbox-white-doors-elite-check",
