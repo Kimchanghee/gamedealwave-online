@@ -519,7 +519,9 @@
       "owner": "claude",
       "creatorSessionId": "claude-cli:20261204-1920",
       "productTier": "core",
-      "tierNote": "fewer than three buy-now conditions evidenced from the KR view"
+      "tierNote": "fewer than three buy-now conditions evidenced from the KR view",
+      "dryRunPassedAt": "2026-12-04T16:39:50Z",
+      "dryRunReceipt": "verify log 20261204T163936Z (gameDryRun, eligible=4)"
     }
   ],
   "blocked": [
