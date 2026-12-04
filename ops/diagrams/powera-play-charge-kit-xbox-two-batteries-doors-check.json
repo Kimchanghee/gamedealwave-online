@@ -1,0 +1,30 @@
+{
+  "images": [
+    {
+      "file": "cover.png",
+      "kind": "columns",
+      "kicker": "GAMEDEALWAVE / BUYING CHECK",
+      "title": "Two batteries, doors for two pad types",
+      "columns": [
+        {
+          "title": "Listed by PowerA",
+          "accent": true,
+          "items": [
+            "Two 1100mAh batteries",
+            "Series X|S and Xbox One doors",
+            "10 ft USB charge cable"
+          ]
+        },
+        {
+          "title": "Check first",
+          "items": [
+            "Which Xbox pad you own",
+            "A free USB port in reach",
+            "Elite Series 2? Skip"
+          ]
+        }
+      ],
+      "foot": "Maker specifications, read 2026-12-05 · GameDealWave diagram"
+    }
+  ]
+}
