@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T17:05:29+09:00",
+  "updated": "2026-12-04T10:47:40.047Z",
   "note": "Prepared manuscripts only. Not published. Each needs: program enabled with real id in src/data/affiliates.json, exact-variant listing check, issued affiliate URL replacing AFFILIATE_URL_PENDING, link-check evidence file, publish time, image copied from ops/queue/images/<slug>/cover.png to public/images/picks/<slug>/cover.png, then the normal gate/publish path.",
   "items": [
     {
@@ -481,6 +481,27 @@
       "productTier": "buy-now",
       "dryRunPassedAt": "2026-12-03T04:31:00.219Z",
       "dryRunReceipt": "rebuild-202610/_ops/game-publisher/runs/2026-12-03T04-31-00-219Z-dryrun.json"
+    },
+    {
+      "slug": "powera-wired-controller-xbox-series-black-10ft-usb-c-check",
+      "program": "amazon",
+      "product": "PowerA Wired Controller For Xbox Series X|S - Black, Gamepad, Video Game Controller Works with Xbox One",
+      "variant": "Black / Wired USB-C / Xbox Series X|S, Xbox One, Windows",
+      "asin": "B08F4444HM",
+      "source": "https://www.powera.com/en-gb/p/xbox/xbox-series-xs/controllers/wired/wired-controller-for-xbox-SmFuhrSpok65_nZX5LK18g/?r=1",
+      "file": "ops/queue/powera-wired-controller-xbox-series-black-10ft-usb-c-check.md",
+      "image": "ops/queue/images/powera-wired-controller-xbox-series-black-10ft-usb-c-check/cover.png",
+      "imageRights": "own diagram",
+      "factsObserved": "2026-12-04T19:29:00+09:00/2026-12-04T19:29:00+09:00",
+      "published": false,
+      "slot": "20261204-1920-shop",
+      "owner": "chatgpt",
+      "creatorSessionId": "2026-12-04_94I4im5zqXSXKu2I",
+      "productTier": "core",
+      "tierNote": "Prior claimed buy-now had only two evidenced conditions; no invented third.",
+      "dryRunPassedAt": "2026-12-04T15:55:19.498Z",
+      "dryRunReceipt": "rebuild-202610/_ops/game-publisher/runs/2026-12-04T15-55-24-082Z-dryrun.json",
+      "finishedBy": "20261204-1300-shop-makeup"
     }
   ],
   "blocked": [

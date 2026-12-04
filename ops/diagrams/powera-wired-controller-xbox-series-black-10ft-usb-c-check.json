@@ -1,0 +1,30 @@
+{
+  "images": [
+    {
+      "file": "cover.png",
+      "kind": "columns",
+      "kicker": "GAMEDEALWAVE / BUYING CHECK",
+      "title": "Wired pad: 10 ft cable, no wireless",
+      "columns": [
+        {
+          "title": "Listed by PowerA",
+          "accent": true,
+          "items": [
+            "Xbox Series X|S, Xbox One, PC",
+            "10 ft USB-C cable",
+            "Headset jack and rumble"
+          ]
+        },
+        {
+          "title": "Check first",
+          "items": [
+            "A free USB port within reach",
+            "Route from seat to port",
+            "Want wireless play? Skip"
+          ]
+        }
+      ],
+      "foot": "Maker specifications, read 2026-12-04 · GameDealWave diagram"
+    }
+  ]
+}
