@@ -543,7 +543,9 @@
       "owner": "claude",
       "creatorSessionId": "2026-12-05_TFbwzFJDhiyHVa9X",
       "productTier": "buy-now",
-      "tierNote": "cheap USB charging accessory for shared Switch households; KR view hides Prime/stock"
+      "tierNote": "cheap USB charging accessory for shared Switch households; KR view hides Prime/stock",
+      "dryRunPassedAt": "2026-12-05T04:12:25Z",
+      "dryRunReceipt": "_ops/game-publisher/runs/2026-12-05T04-12-30-992Z-dryrun.json (gamedealwave dry-run-passed, GATE PASS 49 pages 25 posts)"
     }
   ],
   "blocked": [
