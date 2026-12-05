@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T10:05:24+09:00",
+  "updated": "2026-12-05T17:05:24+09:00",
   "note": "Prepared manuscripts only. Not published. Each needs: program enabled with real id in src/data/affiliates.json, exact-variant listing check, issued affiliate URL replacing AFFILIATE_URL_PENDING, link-check evidence file, publish time, image copied from ops/queue/images/<slug>/cover.png to public/images/picks/<slug>/cover.png, then the normal gate/publish path.",
   "items": [
     {
@@ -479,12 +479,16 @@
       "image": "ops/queue/images/nyko-charge-base-xbox-series-x-s-one-battery-packs-check/cover.png",
       "imageRights": "own diagram",
       "factsObserved": "2026-12-03T04:22:00.000Z/2026-12-03T04:25:00.000Z",
-      "published": false,
+      "published": true,
       "slot": "20261203-1300-shop",
       "owner": "claude",
       "productTier": "buy-now",
       "dryRunPassedAt": "2026-12-03T04:31:00.219Z",
-      "dryRunReceipt": "rebuild-202610/_ops/game-publisher/runs/2026-12-03T04-31-00-219Z-dryrun.json"
+      "dryRunReceipt": "rebuild-202610/_ops/game-publisher/runs/2026-12-03T04-31-00-219Z-dryrun.json",
+      "publishedAt": "2026-12-05T17:05:24+09:00",
+      "liveUrl": "https://gamedealwave.online/picks/nyko-charge-base-xbox-series-x-s-one-battery-packs-check/",
+      "linkPending": false,
+      "programEnabled": true
     },
     {
       "slug": "powera-wired-controller-xbox-series-black-10ft-usb-c-check",
