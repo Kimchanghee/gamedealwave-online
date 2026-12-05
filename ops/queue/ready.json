@@ -526,6 +526,24 @@
       "tierNote": "fewer than three buy-now conditions evidenced from the KR view",
       "dryRunPassedAt": "2026-12-04T16:39:50Z",
       "dryRunReceipt": "verify log 20261204T163936Z (gameDryRun, eligible=4)"
+    },
+    {
+      "slug": "powera-joy-con-charging-dock-switch-pro-controller-limit-check",
+      "program": "amazon",
+      "product": "PowerA Joy-Con Charging Dock for Nintendo Switch",
+      "variant": "Joy-Con Charging Dock / Black / 1501406-02",
+      "asin": "B01MR6JD1M",
+      "source": "https://www.powera.com/p/nintendo/nintendo-switch/charging/joy-con-charging-dock-for-nintendo-switch-1501406-02",
+      "file": "ops/queue/powera-joy-con-charging-dock-switch-pro-controller-limit-check.md",
+      "image": "ops/queue/images/powera-joy-con-charging-dock-switch-pro-controller-limit-check/cover.png",
+      "imageRights": "own diagram",
+      "factsObserved": "2026-12-05T13:12:00+09:00/2026-12-05T13:20:00+09:00",
+      "published": false,
+      "slot": "20261205-1300-shop",
+      "owner": "claude",
+      "creatorSessionId": "2026-12-05_TFbwzFJDhiyHVa9X",
+      "productTier": "buy-now",
+      "tierNote": "cheap USB charging accessory for shared Switch households; KR view hides Prime/stock"
     }
   ],
   "blocked": [

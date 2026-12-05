@@ -1,0 +1,30 @@
+{
+  "images": [
+    {
+      "file": "cover.png",
+      "kind": "columns",
+      "kicker": "GAMEDEALWAVE / BUYING CHECK",
+      "title": "Four Joy-Con on one dock, no Pro slot",
+      "columns": [
+        {
+          "title": "Listed by PowerA",
+          "accent": true,
+          "items": [
+            "Up to 4 Joy-Con at once",
+            "An LED for each Joy-Con",
+            "USB power, 3 ft cable"
+          ]
+        },
+        {
+          "title": "Check first",
+          "items": [
+            "Pro Controller? Other base",
+            "Switch or OLED listed",
+            "A free USB port in reach"
+          ]
+        }
+      ],
+      "foot": "Maker specifications, read 2026-12-05 · GameDealWave diagram"
+    }
+  ]
+}
