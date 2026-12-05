@@ -1,0 +1,30 @@
+{
+  "images": [
+    {
+      "file": "cover.png",
+      "kind": "columns",
+      "kicker": "GAMEDEALWAVE / BUYING CHECK",
+      "title": "PS5 Disc Drive fits slim and Pro only",
+      "columns": [
+        {
+          "title": "Listed by Sony",
+          "accent": true,
+          "items": [
+            "PS5 Digital Edition slim",
+            "PS5 Pro consoles",
+            "Pairs online at setup"
+          ]
+        },
+        {
+          "title": "Check first",
+          "items": [
+            "Original CFI-1000 not named",
+            "Model label on your console",
+            "Keep the cover and feet"
+          ]
+        }
+      ],
+      "foot": "Sony product and support pages, read 2026-12-05 · GameDealWave diagram"
+    }
+  ]
+}

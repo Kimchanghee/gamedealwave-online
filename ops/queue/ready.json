@@ -550,6 +550,26 @@
       "tierNote": "cheap USB charging accessory for shared Switch households; KR view hides Prime/stock",
       "dryRunPassedAt": "2026-12-05T04:12:25Z",
       "dryRunReceipt": "_ops/game-publisher/runs/2026-12-05T04-12-30-992Z-dryrun.json (gamedealwave dry-run-passed, GATE PASS 49 pages 25 posts)"
+    },
+    {
+      "slug": "ps5-disc-drive-slim-pro-model-fit-pairing-check",
+      "program": "amazon",
+      "product": "PlayStation Disc Drive For PS5 Digital Edition Consoles (slim)",
+      "variant": "CFI-ZDD1 / PS5 Digital Edition slim (CFI-2000 group) or PS5 Pro",
+      "asin": "B0CL5HJNLM",
+      "source": "https://direct.playstation.com/en-us/buy-accessories/disc-drive-for-ps5-digital-edition-consoles",
+      "file": "ops/queue/ps5-disc-drive-slim-pro-model-fit-pairing-check.md",
+      "image": "ops/queue/images/ps5-disc-drive-slim-pro-model-fit-pairing-check/cover.png",
+      "imageRights": "own diagram",
+      "factsObserved": "2026-12-05T19:20:00+09:00/2026-12-05T19:26:00+09:00",
+      "published": false,
+      "slot": "20261205-1920-shop",
+      "owner": "claude",
+      "creatorSessionId": "2026-12-05_nAZs2v9OU7tEVPnC",
+      "productTier": "buy-now",
+      "tierNote": "console accessory (disc drive) with large review base seen in search snippet; Sony-listed fit check; KR view hides Prime/stock",
+      "dryRunPassedAt": "2026-12-05T10:30:53Z",
+      "dryRunReceipt": "_ops/game-publisher/runs/2026-12-05T10-30-53-091Z-dryrun.json (gamedealwave dry-run-passed, GATE PASS 50 pages 26 posts, eligible=4)"
     }
   ],
   "blocked": [
