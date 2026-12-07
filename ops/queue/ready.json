@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T17:05:26+09:00",
+  "updated": "2026-12-07T19:31:17+09:00",
   "note": "Prepared manuscripts only. Not published. Each needs: program enabled with real id in src/data/affiliates.json, exact-variant listing check, issued affiliate URL replacing AFFILIATE_URL_PENDING, link-check evidence file, publish time, image copied from ops/queue/images/<slug>/cover.png to public/images/picks/<slug>/cover.png, then the normal gate/publish path.",
   "items": [
     {
@@ -586,6 +586,46 @@
       "liveUrl": "https://gamedealwave.online/picks/ps5-disc-drive-slim-pro-model-fit-pairing-check/",
       "linkPending": false,
       "programEnabled": true
+    },
+    {
+      "slug": "8bitdo-ultimate-2c-wired-windows-android-not-console-check",
+      "program": "amazon",
+      "product": "8BITDO Ultimate 2C Wired Controller - Mint",
+      "variant": "Color Mint / Style Ultimate 2C / wired USB",
+      "asin": "B0D72WYT8Z",
+      "source": "https://www.8bitdo.com/ultimate-2c-wired-controller/",
+      "file": "ops/queue/8bitdo-ultimate-2c-wired-windows-android-not-console-check.md",
+      "image": "ops/queue/images/8bitdo-ultimate-2c-wired-windows-android-not-console-check/cover.png",
+      "imageRights": "own diagram",
+      "factsObserved": "2026-12-07T19:26:00+09:00/2026-12-07T19:28:00+09:00",
+      "published": false,
+      "linkPending": false,
+      "programEnabled": true,
+      "slot": "20261207-1920-shop",
+      "owner": "claude",
+      "creatorSessionId": "claude-cli:20261207-1920",
+      "productTier": "buy-now",
+      "tierNote": "wired budget controller; Prime/Best Sellers/review volume not confirmed on page"
+    },
+    {
+      "slug": "8bitdo-lite-se-limited-mobility-switch-apple-android-check",
+      "program": "amazon",
+      "product": "8Bitdo Lite SE Bluetooth Gamepad for Gamers with Limited Mobility",
+      "variant": "Lite SE / Bluetooth gamepad",
+      "asin": "B0B4D3LC21",
+      "source": "https://www.8bitdo.com/lite-se/",
+      "file": "ops/queue/8bitdo-lite-se-limited-mobility-switch-apple-android-check.md",
+      "image": "ops/queue/images/8bitdo-lite-se-limited-mobility-switch-apple-android-check/cover.png",
+      "imageRights": "own diagram",
+      "factsObserved": "2026-12-07T19:26:00+09:00/2026-12-07T19:28:00+09:00",
+      "published": false,
+      "linkPending": false,
+      "programEnabled": true,
+      "slot": "20261207-1920-shop",
+      "owner": "claude",
+      "creatorSessionId": "claude-cli:20261207-1920",
+      "productTier": "considered",
+      "tierNote": "accessibility-focused controller; Prime/Best Sellers/review volume not confirmed on page"
     }
   ],
   "blocked": [

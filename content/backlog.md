@@ -71,3 +71,5 @@ Picks (hourly commerce posts) are written only from `ops/POSTING-RULES.md` and n
 | nyko-charge-base-xbox-series-x-s-one-battery-packs-check | pick | queued | Nyko Charge Base for Xbox: What Comes With the Dock? | SHOP 2026-12-03 13:00 (owner claude, takeover claude_from_gemini); own diagram; exact native ASIN B08N9KYV71; buy-now; dry-run passed |
 
 | powera-joy-con-charging-dock-switch-pro-controller-limit-check | pick | queued | PowerA Joy-Con Dock: Does It Charge a Pro Controller? | SHOP 2026-12-05 13:00 (owner claude); own diagram; exact native ASIN B01MR6JD1M; buy-now; dry-run passed |
+| 8bitdo-ultimate-2c-wired-windows-android-not-console-check | pick | queued | 8BitDo Ultimate 2C Wired: Which Devices Does It Support? | SHOP 2026-12-07 19:20 (owner claude); own diagram; exact native ASIN B0D72WYT8Z; buy-now |
+| 8bitdo-lite-se-limited-mobility-switch-apple-android-check | pick | queued | 8BitDo Lite SE Gamepad: Who Is It Built For and Fit For? | SHOP 2026-12-07 19:20 (owner claude); own diagram; exact native ASIN B0B4D3LC21; considered |

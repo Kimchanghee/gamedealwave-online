@@ -1,0 +1,30 @@
+{
+ "images": [
+  {
+   "file": "cover.png",
+   "kind": "columns",
+   "kicker": "GAMEDEALWAVE / BUYING CHECK",
+   "title": "Lite SE: all buttons on the face",
+   "columns": [
+    {
+     "title": "Design points",
+     "accent": true,
+     "items": [
+      "Lower button resistance",
+      "More sensitive sticks",
+      "Dedicated L3 and R3"
+     ]
+    },
+    {
+     "title": "Check first",
+     "items": [
+      "Minimum OS version",
+      "Motion is Switch only",
+      "Windows not listed"
+     ]
+    }
+   ],
+   "foot": "8BitDo pages, read 2026-12-07 · GameDealWave diagram"
+  }
+ ]
+}

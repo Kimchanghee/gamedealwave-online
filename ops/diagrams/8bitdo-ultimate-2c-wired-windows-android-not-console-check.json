@@ -1,0 +1,30 @@
+{
+ "images": [
+  {
+   "file": "cover.png",
+   "kind": "columns",
+   "kicker": "GAMEDEALWAVE / BUYING CHECK",
+   "title": "Ultimate 2C Wired: PC and Android",
+   "columns": [
+    {
+     "title": "Listed by 8BitDo",
+     "accent": true,
+     "items": [
+      "Windows 10 and above",
+      "Android 9.0 and above",
+      "Wired USB connection"
+     ]
+    },
+    {
+     "title": "Check first",
+     "items": [
+      "Xbox layout, not Xbox console",
+      "PlayStation not listed",
+      "Switch not listed"
+     ]
+    }
+   ],
+   "foot": "8BitDo pages, read 2026-12-07 · GameDealWave diagram"
+  }
+ ]
+}
