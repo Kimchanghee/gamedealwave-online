@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T17:05:30+09:00",
+  "updated": "2026-12-07T10:05:30+09:00",
   "note": "Prepared manuscripts only. Not published. Each needs: program enabled with real id in src/data/affiliates.json, exact-variant listing check, issued affiliate URL replacing AFFILIATE_URL_PENDING, link-check evidence file, publish time, image copied from ops/queue/images/<slug>/cover.png to public/images/picks/<slug>/cover.png, then the normal gate/publish path.",
   "items": [
     {
@@ -550,14 +550,18 @@
       "image": "ops/queue/images/powera-joy-con-charging-dock-switch-pro-controller-limit-check/cover.png",
       "imageRights": "own diagram",
       "factsObserved": "2026-12-05T13:12:00+09:00/2026-12-05T13:20:00+09:00",
-      "published": false,
+      "published": true,
       "slot": "20261205-1300-shop",
       "owner": "claude",
       "creatorSessionId": "2026-12-05_TFbwzFJDhiyHVa9X",
       "productTier": "buy-now",
       "tierNote": "cheap USB charging accessory for shared Switch households; KR view hides Prime/stock",
       "dryRunPassedAt": "2026-12-05T04:12:25Z",
-      "dryRunReceipt": "_ops/game-publisher/runs/2026-12-05T04-12-30-992Z-dryrun.json (gamedealwave dry-run-passed, GATE PASS 49 pages 25 posts)"
+      "dryRunReceipt": "_ops/game-publisher/runs/2026-12-05T04-12-30-992Z-dryrun.json (gamedealwave dry-run-passed, GATE PASS 49 pages 25 posts)",
+      "publishedAt": "2026-12-07T10:05:30+09:00",
+      "liveUrl": "https://gamedealwave.online/picks/powera-joy-con-charging-dock-switch-pro-controller-limit-check/",
+      "linkPending": false,
+      "programEnabled": true
     },
     {
       "slug": "ps5-disc-drive-slim-pro-model-fit-pairing-check",
