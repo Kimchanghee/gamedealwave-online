@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T10:05:30+09:00",
+  "updated": "2026-12-07T17:05:26+09:00",
   "note": "Prepared manuscripts only. Not published. Each needs: program enabled with real id in src/data/affiliates.json, exact-variant listing check, issued affiliate URL replacing AFFILIATE_URL_PENDING, link-check evidence file, publish time, image copied from ops/queue/images/<slug>/cover.png to public/images/picks/<slug>/cover.png, then the normal gate/publish path.",
   "items": [
     {
@@ -574,14 +574,18 @@
       "image": "ops/queue/images/ps5-disc-drive-slim-pro-model-fit-pairing-check/cover.png",
       "imageRights": "own diagram",
       "factsObserved": "2026-12-05T19:20:00+09:00/2026-12-05T19:26:00+09:00",
-      "published": false,
+      "published": true,
       "slot": "20261205-1920-shop",
       "owner": "claude",
       "creatorSessionId": "2026-12-05_nAZs2v9OU7tEVPnC",
       "productTier": "buy-now",
       "tierNote": "console accessory (disc drive) with large review base seen in search snippet; Sony-listed fit check; KR view hides Prime/stock",
       "dryRunPassedAt": "2026-12-05T10:30:53Z",
-      "dryRunReceipt": "_ops/game-publisher/runs/2026-12-05T10-30-53-091Z-dryrun.json (gamedealwave dry-run-passed, GATE PASS 50 pages 26 posts, eligible=4)"
+      "dryRunReceipt": "_ops/game-publisher/runs/2026-12-05T10-30-53-091Z-dryrun.json (gamedealwave dry-run-passed, GATE PASS 50 pages 26 posts, eligible=4)",
+      "publishedAt": "2026-12-07T17:05:26+09:00",
+      "liveUrl": "https://gamedealwave.online/picks/ps5-disc-drive-slim-pro-model-fit-pairing-check/",
+      "linkPending": false,
+      "programEnabled": true
     }
   ],
   "blocked": [
