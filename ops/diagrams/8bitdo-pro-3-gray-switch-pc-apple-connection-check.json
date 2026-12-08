@@ -1,0 +1,30 @@
+{
+ "images": [
+  {
+   "file": "cover.png",
+   "kind": "columns",
+   "kicker": "GAMEDEALWAVE / BUYING CHECK",
+   "title": "Pro 3: match device and connection",
+   "columns": [
+    {
+     "title": "Listed by 8BitDo",
+     "accent": true,
+     "items": [
+      "Windows: 2.4G or USB",
+      "Switch: Bluetooth, 2.4G, USB",
+      "Apple: Bluetooth or USB"
+     ]
+    },
+    {
+     "title": "Check first",
+     "items": [
+      "Your system version",
+      "Motion: Switch and Steam",
+      "No Bluetooth for Windows"
+     ]
+    }
+   ],
+   "foot": "8BitDo pages, read 2026-12-08 · GameDealWave diagram"
+  }
+ ]
+}

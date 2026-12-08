@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T10:05:31+09:00",
+  "updated": "2026-12-08T13:17:21+09:00",
   "note": "Prepared manuscripts only. Not published. Each needs: program enabled with real id in src/data/affiliates.json, exact-variant listing check, issued affiliate URL replacing AFFILIATE_URL_PENDING, link-check evidence file, publish time, image copied from ops/queue/images/<slug>/cover.png to public/images/picks/<slug>/cover.png, then the normal gate/publish path.",
   "items": [
     {
@@ -628,6 +628,46 @@
       "creatorSessionId": "claude-cli:20261207-1920",
       "productTier": "considered",
       "tierNote": "accessibility-focused controller; Prime/Best Sellers/review volume not confirmed on page"
+    },
+    {
+      "slug": "8bitdo-pro-3-gray-switch-pc-apple-connection-check",
+      "program": "amazon",
+      "product": "8BitDo Pro 3 Bluetooth Controller - Gray",
+      "variant": "Color Gray",
+      "asin": "B0FFGJ3TWP",
+      "source": "https://www.8bitdo.com/pro3/",
+      "file": "ops/queue/8bitdo-pro-3-gray-switch-pc-apple-connection-check.md",
+      "image": "ops/queue/images/8bitdo-pro-3-gray-switch-pc-apple-connection-check/cover.png",
+      "imageRights": "own diagram",
+      "factsObserved": "2026-12-08T13:07:00+09:00/2026-12-08T13:09:00+09:00",
+      "published": false,
+      "linkPending": false,
+      "programEnabled": true,
+      "slot": "20261208-1300-shop",
+      "owner": "claude",
+      "creatorSessionId": "claude-cli:20261208-1300",
+      "productTier": "core",
+      "tierNote": "premium multi-platform controller; Prime/Best Sellers/review volume not confirmed on page"
+    },
+    {
+      "slug": "8bitdo-micro-pocket-controller-switch-android-keyboard-mode-check",
+      "program": "amazon",
+      "product": "8BitDo Micro Bluetooth Gamepad - Blue",
+      "variant": "Color Blue",
+      "asin": "B0CDG5HCCH",
+      "source": "https://www.8bitdo.com/micro/",
+      "file": "ops/queue/8bitdo-micro-pocket-controller-switch-android-keyboard-mode-check.md",
+      "image": "ops/queue/images/8bitdo-micro-pocket-controller-switch-android-keyboard-mode-check/cover.png",
+      "imageRights": "own diagram",
+      "factsObserved": "2026-12-08T13:07:00+09:00/2026-12-08T13:09:00+09:00",
+      "published": false,
+      "linkPending": false,
+      "programEnabled": true,
+      "slot": "20261208-1300-shop",
+      "owner": "claude",
+      "creatorSessionId": "claude-cli:20261208-1300",
+      "productTier": "buy-now",
+      "tierNote": "small low-cost accessory pad; Prime/Best Sellers/review volume not confirmed on page"
     }
   ],
   "blocked": [

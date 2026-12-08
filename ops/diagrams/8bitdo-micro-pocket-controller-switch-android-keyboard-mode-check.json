@@ -1,0 +1,30 @@
+{
+ "images": [
+  {
+   "file": "cover.png",
+   "kind": "columns",
+   "kicker": "GAMEDEALWAVE / BUYING CHECK",
+   "title": "Micro: tiny pad, clear limits",
+   "columns": [
+    {
+     "title": "Listed by 8BitDo",
+     "accent": true,
+     "items": [
+      "Switch and Android",
+      "Keyboard mode for others",
+      "24.8g, 16 buttons"
+     ]
+    },
+    {
+     "title": "Check first",
+     "items": [
+      "No vibration or motion",
+      "No console wake up",
+      "App accepts key input"
+     ]
+    }
+   ],
+   "foot": "8BitDo pages, read 2026-12-08 · GameDealWave diagram"
+  }
+ ]
+}
