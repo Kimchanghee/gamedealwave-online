@@ -1,0 +1,30 @@
+{
+ "images": [
+  {
+   "file": "cover.png",
+   "kind": "columns",
+   "kicker": "GAMEDEALWAVE / BUYING CHECK",
+   "title": "Leverless: relearn movement",
+   "columns": [
+    {
+     "title": "Listed by 8BitDo",
+     "accent": true,
+     "items": [
+      "Buttons instead of lever",
+      "301 x 201 x 22mm, 1123g",
+      "2.4G and wired"
+     ]
+    },
+    {
+     "title": "Check first",
+     "items": [
+      "Xbox or Windows only",
+      "Lap or desk space",
+      "Time to practice"
+     ]
+    }
+   ],
+   "foot": "8BitDo pages, read 2026-12-09 · GameDealWave diagram"
+  }
+ ]
+}

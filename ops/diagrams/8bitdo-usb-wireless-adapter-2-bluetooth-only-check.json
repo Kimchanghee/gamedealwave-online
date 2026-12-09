@@ -1,0 +1,30 @@
+{
+ "images": [
+  {
+   "file": "cover.png",
+   "kind": "columns",
+   "kicker": "GAMEDEALWAVE / BUYING CHECK",
+   "title": "Adapter 2: check the pad first",
+   "columns": [
+    {
+     "title": "Listed by 8BitDo",
+     "accent": true,
+     "items": [
+      "Bluetooth pads only",
+      "Switch, PC, SteamOS, Pi",
+      "56 x 24 x 8mm, 10g"
+     ]
+    },
+    {
+     "title": "Check first",
+     "items": [
+      "Your pad has Bluetooth",
+      "Free USB port and fit",
+      "Vibration limits"
+     ]
+    }
+   ],
+   "foot": "8BitDo pages, read 2026-12-09 · GameDealWave diagram"
+  }
+ ]
+}
