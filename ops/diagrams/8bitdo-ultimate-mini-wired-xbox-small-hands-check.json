@@ -1,0 +1,30 @@
+{
+ "images": [
+  {
+   "file": "cover.png",
+   "kind": "columns",
+   "kicker": "GAMEDEALWAVE / BUYING CHECK",
+   "title": "Ultimate Mini: a smaller Xbox pad",
+   "columns": [
+    {
+     "title": "Listed by 8BitDo",
+     "accent": true,
+     "items": [
+      "Xbox Series X|S, One, Windows",
+      "135.2 x 95.4 x 58.6mm, 189.6g",
+      "2.5m wired USB cable"
+     ]
+    },
+    {
+     "title": "Check first",
+     "items": [
+      "No wireless mode",
+      "Distance to the console",
+      "Color shown on the listing"
+     ]
+    }
+   ],
+   "foot": "8BitDo pages, read 2026-12-10 · GameDealWave diagram"
+  }
+ ]
+}

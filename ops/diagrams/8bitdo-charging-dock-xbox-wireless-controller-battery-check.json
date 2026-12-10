@@ -1,0 +1,30 @@
+{
+ "images": [
+  {
+   "file": "cover.png",
+   "kind": "columns",
+   "kicker": "GAMEDEALWAVE / BUYING CHECK",
+   "title": "Xbox dock: what is in the box",
+   "columns": [
+    {
+     "title": "Included",
+     "accent": true,
+     "items": [
+      "Dock and USB cable",
+      "One 1100mAh NiMH pack",
+      "Two battery doors"
+     ]
+    },
+    {
+     "title": "Check first",
+     "items": [
+      "Power adapter not included",
+      "One controller at a time",
+      "Your controller model"
+     ]
+    }
+   ],
+   "foot": "8BitDo pages, read 2026-12-10 · GameDealWave diagram"
+  }
+ ]
+}

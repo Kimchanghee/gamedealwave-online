@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T10:05:38+09:00",
+  "updated": "2026-12-10T13:15:55+09:00",
   "note": "Prepared manuscripts only. Not published. Each needs: program enabled with real id in src/data/affiliates.json, exact-variant listing check, issued affiliate URL replacing AFFILIATE_URL_PENDING, link-check evidence file, publish time, image copied from ops/queue/images/<slug>/cover.png to public/images/picks/<slug>/cover.png, then the normal gate/publish path.",
   "items": [
     {
@@ -716,6 +716,46 @@
       "creatorSessionId": "claude-cli:20261209-1300",
       "productTier": "core",
       "tierNote": "arcade controller; Prime/Best Sellers/review volume not confirmed on page"
+    },
+    {
+      "slug": "8bitdo-ultimate-mini-wired-xbox-small-hands-check",
+      "program": "amazon",
+      "product": "8BitDo Ultimate Mini Wired Controller for Xbox - White",
+      "variant": "White / Wired USB",
+      "asin": "B0DNQ9FXJW",
+      "source": "https://www.8bitdo.com/ultimate-mini-wired-controller-xbox/",
+      "file": "ops/queue/8bitdo-ultimate-mini-wired-xbox-small-hands-check.md",
+      "image": "ops/queue/images/8bitdo-ultimate-mini-wired-xbox-small-hands-check/cover.png",
+      "imageRights": "own diagram",
+      "factsObserved": "2026-12-10T13:15:55+09:00/2026-12-10T13:15:55+09:00",
+      "published": false,
+      "linkPending": false,
+      "programEnabled": true,
+      "slot": "20261210-1300-shop",
+      "owner": "claude",
+      "creatorSessionId": "claude-cli:20261210-1300",
+      "productTier": "buy-now",
+      "tierNote": "low-cost wired pad, gift-type; Prime/Best Sellers/review volume not confirmed on page"
+    },
+    {
+      "slug": "8bitdo-charging-dock-xbox-wireless-controller-battery-check",
+      "program": "amazon",
+      "product": "8BitDo Charging Dock for Xbox Wireless Controllers - White",
+      "variant": "White / one 1100mAh battery pack",
+      "asin": "B0D5LPJ2NN",
+      "source": "https://www.8bitdo.com/charging-dock-for-xbox/",
+      "file": "ops/queue/8bitdo-charging-dock-xbox-wireless-controller-battery-check.md",
+      "image": "ops/queue/images/8bitdo-charging-dock-xbox-wireless-controller-battery-check/cover.png",
+      "imageRights": "own diagram",
+      "factsObserved": "2026-12-10T13:15:55+09:00/2026-12-10T13:15:55+09:00",
+      "published": false,
+      "linkPending": false,
+      "programEnabled": true,
+      "slot": "20261210-1300-shop",
+      "owner": "claude",
+      "creatorSessionId": "claude-cli:20261210-1300",
+      "productTier": "buy-now",
+      "tierNote": "low-cost accessory; Prime/Best Sellers/review volume not confirmed on page"
     }
   ],
   "blocked": [
