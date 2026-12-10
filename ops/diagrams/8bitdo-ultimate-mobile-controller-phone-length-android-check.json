@@ -1,0 +1,30 @@
+{
+ "images": [
+  {
+   "file": "cover.png",
+   "kind": "columns",
+   "kicker": "GAMEDEALWAVE / BUYING CHECK",
+   "title": "Mobile controller: measure the phone",
+   "columns": [
+    {
+     "title": "Listed by 8BitDo",
+     "accent": true,
+     "items": [
+      "Fits 100mm to 170mm long",
+      "Android 13.0 and above",
+      "Bluetooth, 236g"
+     ]
+    },
+    {
+     "title": "Check first",
+     "items": [
+      "Length with the case on",
+      "Your Android version",
+      "Listing says Android"
+     ]
+    }
+   ],
+   "foot": "8BitDo page, read 2026-12-10 · GameDealWave diagram"
+  }
+ ]
+}

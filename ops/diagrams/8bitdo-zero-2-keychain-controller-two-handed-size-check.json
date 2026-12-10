@@ -1,0 +1,30 @@
+{
+ "images": [
+  {
+   "file": "cover.png",
+   "kind": "columns",
+   "kicker": "GAMEDEALWAVE / BUYING CHECK",
+   "title": "Zero 2: a pad that hangs on your keys",
+   "columns": [
+    {
+     "title": "Listed by 8BitDo",
+     "accent": true,
+     "items": [
+      "Switch, Windows, Android",
+      "73 x 36.5 x 14.7mm, 20.7g",
+      "8 hours, Bluetooth"
+     ]
+    },
+    {
+     "title": "Check first",
+     "items": [
+      "Apple devices not listed",
+      "Very small for long play",
+      "Firmware for Switch 2"
+     ]
+    }
+   ],
+   "foot": "8BitDo page, read 2026-12-10 · GameDealWave diagram"
+  }
+ ]
+}
