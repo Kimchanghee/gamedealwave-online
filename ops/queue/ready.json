@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T13:17:41+09:00",
+  "updated": "2026-12-11T17:05:33+09:00",
   "note": "Prepared manuscripts only. Not published. Each needs: program enabled with real id in src/data/affiliates.json, exact-variant listing check, issued affiliate URL replacing AFFILIATE_URL_PENDING, link-check evidence file, publish time, image copied from ops/queue/images/<slug>/cover.png to public/images/picks/<slug>/cover.png, then the normal gate/publish path.",
   "items": [
     {
@@ -752,14 +752,16 @@
       "image": "ops/queue/images/8bitdo-charging-dock-xbox-wireless-controller-battery-check/cover.png",
       "imageRights": "own diagram",
       "factsObserved": "2026-12-10T13:15:55+09:00/2026-12-10T13:15:55+09:00",
-      "published": false,
+      "published": true,
       "linkPending": false,
       "programEnabled": true,
       "slot": "20261210-1300-shop",
       "owner": "claude",
       "creatorSessionId": "claude-cli:20261210-1300",
       "productTier": "buy-now",
-      "tierNote": "low-cost accessory; Prime/Best Sellers/review volume not confirmed on page"
+      "tierNote": "low-cost accessory; Prime/Best Sellers/review volume not confirmed on page",
+      "publishedAt": "2026-12-11T17:05:33+09:00",
+      "liveUrl": "https://gamedealwave.online/picks/8bitdo-charging-dock-xbox-wireless-controller-battery-check/"
     },
     {
       "slug": "8bitdo-zero-2-keychain-controller-two-handed-size-check",
