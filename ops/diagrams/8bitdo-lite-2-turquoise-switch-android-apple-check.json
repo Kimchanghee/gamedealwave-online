@@ -1,0 +1,30 @@
+{
+ "images": [
+  {
+   "file": "cover.png",
+   "kind": "columns",
+   "kicker": "GAMEDEALWAVE / BUYING CHECK",
+   "title": "Lite 2: small pad, short list",
+   "columns": [
+    {
+     "title": "Listed by 8BitDo",
+     "accent": true,
+     "items": [
+      "120 x 65.95 x 35.45mm",
+      "82.73g, 18 play hours",
+      "Bluetooth and USB-C"
+     ]
+    },
+    {
+     "title": "Check first",
+     "items": [
+      "Windows is not listed",
+      "System version required",
+      "Hand size and grip"
+     ]
+    }
+   ],
+   "foot": "8BitDo page, read 2026-12-11 · GameDealWave diagram"
+  }
+ ]
+}

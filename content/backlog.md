@@ -81,3 +81,5 @@ Picks (hourly commerce posts) are written only from `ops/POSTING-RULES.md` and n
 | 8bitdo-charging-dock-xbox-wireless-controller-battery-check | pick | queued | 8BitDo Xbox Charging Dock: Will It Fit Your Controller? | SHOP 2026-12-10 13:00 (owner claude); own diagram; exact native ASIN B0D5LPJ2NN; buy-now |
 | 8bitdo-zero-2-keychain-controller-two-handed-size-check | pick | queued | 8BitDo Zero 2 Keychain Controller: What Can It Play? | SHOP 2026-12-10 19:20 (owner claude); own diagram; ASIN B081HML6MP; buy-now |
 | 8bitdo-ultimate-mobile-controller-phone-length-android-check | pick | queued | 8BitDo Mobile Controller: Will Your Android Phone Fit? | SHOP 2026-12-10 19:20 (owner claude); own diagram; ASIN B0DK37CSHP; core |
+| 8bitdo-arcade-stick-switch-windows-size-weight-check | pick | queued | 8BitDo Arcade Stick for Switch: Will It Fit Your Lap? | SHOP 2026-12-11 13:00 (owner claude); own diagram; ASIN B08GJC5WSS; core |
+| 8bitdo-lite-2-turquoise-switch-android-apple-check | pick | queued | 8BitDo Lite 2: Small Enough for Your Hands and Games? | SHOP 2026-12-11 13:00 (owner claude); own diagram; ASIN B0B3DH1Z4P; buy-now |

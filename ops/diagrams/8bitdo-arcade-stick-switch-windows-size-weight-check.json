@@ -1,0 +1,30 @@
+{
+ "images": [
+  {
+   "file": "cover.png",
+   "kind": "columns",
+   "kicker": "GAMEDEALWAVE / BUYING CHECK",
+   "title": "Arcade Stick: size and links",
+   "columns": [
+    {
+     "title": "Listed by 8BitDo",
+     "accent": true,
+     "items": [
+      "303 x 203 x 111.5mm",
+      "2100g with 1000mAh battery",
+      "Bluetooth, 2.4G, USB-C"
+     ]
+    },
+    {
+     "title": "Check first",
+     "items": [
+      "Switch or Windows only",
+      "Room on lap or desk",
+      "Lever or leverless habit"
+     ]
+    }
+   ],
+   "foot": "8BitDo page, read 2026-12-11 · GameDealWave diagram"
+  }
+ ]
+}
