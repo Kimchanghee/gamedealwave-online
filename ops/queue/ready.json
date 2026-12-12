@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T17:05:33+09:00",
+  "updated": "2026-12-12T10:05:40+09:00",
   "note": "Prepared manuscripts only. Not published. Each needs: program enabled with real id in src/data/affiliates.json, exact-variant listing check, issued affiliate URL replacing AFFILIATE_URL_PENDING, link-check evidence file, publish time, image copied from ops/queue/images/<slug>/cover.png to public/images/picks/<slug>/cover.png, then the normal gate/publish path.",
   "items": [
     {
@@ -774,13 +774,15 @@
       "image": "ops/queue/images/8bitdo-zero-2-keychain-controller-two-handed-size-check/cover.png",
       "imageRights": "own diagram",
       "factsObserved": "2026-12-10T19:24:00+09:00/2026-12-10T19:24:00+09:00",
-      "published": false,
+      "published": true,
       "linkPending": false,
       "programEnabled": true,
       "slot": "20261210-1920-shop",
       "owner": "claude",
       "creatorSessionId": "claude-cli:20261210-1920",
-      "productTier": "buy-now"
+      "productTier": "buy-now",
+      "publishedAt": "2026-12-12T10:05:40+09:00",
+      "liveUrl": "https://gamedealwave.online/picks/8bitdo-zero-2-keychain-controller-two-handed-size-check/"
     },
     {
       "slug": "8bitdo-ultimate-mobile-controller-phone-length-android-check",
