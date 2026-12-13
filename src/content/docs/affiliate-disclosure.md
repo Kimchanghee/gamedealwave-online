@@ -27,6 +27,6 @@ Amazon prices, availability and ratings change constantly, and Amazon only allow
 
 ## What about ads?
 
-Some pages may show advertising served by Google AdSense. Ads are labelled and are separate from product links. See the [privacy policy](/privacy/) for how ad cookies work and how to opt out.
+GameDealWave carries no advertising at present, and no ad script is loaded on any page. Product links are separate from editorial content. See the [privacy policy](/privacy/) for how third-party services handle data.
 
 Questions: [contact@gamedealwave.online](mailto:contact@gamedealwave.online).

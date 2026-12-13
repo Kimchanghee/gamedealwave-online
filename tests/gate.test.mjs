@@ -47,12 +47,11 @@ test('with the issued Associates tag, links carry ?tag= and the Amazon statement
   assert.notEqual(disclosureFor('amazon'), NO_TAG_STATEMENT);
 });
 
-// Ads gate wiring: AdSense loader is behind site.adsEnabled, which defaults to false.
-test('ads are disabled by default and the AdSense loader is gated', () => {
+// 2026-12-13: AdSense was removed from the site entirely (loader, account meta and ad units),
+// so the layout, config and components must not carry any AdSense wiring. ads.txt is kept.
+test('no AdSense loader, account meta or ad slot is wired into the layout', () => {
   const cfg = readFileSync('src/site.config.ts', 'utf8');
-  assert.match(cfg, /adsEnabled:\s*env\.PUBLIC_ADS_ENABLED === 'true'/);
+  assert.doesNotMatch(cfg, /adsEnabled|adsenseClient/);
   const layout = readFileSync('src/layouts/Base.astro', 'utf8');
-  assert.match(layout, /\{site\.adsEnabled && <script[^>]*adsbygoogle\.js\?client=\$\{site\.adsenseClient\}/);
-  assert.match(layout, /<meta name="google-adsense-account" content=\{site\.adsenseClient\} \/>/);
-  assert.doesNotMatch(layout.replace(/\{site\.adsEnabled && <script[^\n]*\n/, ''), /adsbygoogle\.js/);
+  assert.doesNotMatch(layout, /adsbygoogle|google-adsense-account|pagead2/);
 });

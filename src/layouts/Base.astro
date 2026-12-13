@@ -39,7 +39,6 @@ const consentRegions = ['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','
   <meta name="twitter:description" content={description} />
   <meta name="twitter:image" content={ogUrl} />
   {site.gscVerification && <meta name="google-site-verification" content={site.gscVerification} />}
-  <meta name="google-adsense-account" content={site.adsenseClient} />
   <script is:inline define:vars={{ regions: consentRegions }}>
     window.dataLayer = window.dataLayer || [];
     function gtag(){dataLayer.push(arguments);}
@@ -49,7 +48,6 @@ const consentRegions = ['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','
   </script>
   {site.ga4Id && <script async src={`https://www.googletagmanager.com/gtag/js?id=${site.ga4Id}`}></script>}
   {site.ga4Id && <script is:inline define:vars={{ id: site.ga4Id }}>gtag('js', new Date()); gtag('config', id);</script>}
-  {site.adsEnabled && <script async src={`https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${site.adsenseClient}`} crossorigin="anonymous"></script>}
   <script type="application/ld+json" set:html={ld} />
 </head>
 <body data-affiliate={isAffiliateMode() ? 'on' : 'off'}>

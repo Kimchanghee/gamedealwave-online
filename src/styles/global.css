@@ -143,8 +143,6 @@ h3 { font-size: var(--step-1); font-weight: 700; margin: 1.5rem 0 .4rem; }
 .railcard h2 { font-size: 1rem; margin: 0 0 .5rem; text-transform: uppercase; font-family: var(--mono); }
 .railcard ul { margin: 0; padding-left: 1.1rem; }
 .railcard li { margin: .35rem 0; }
-.adslot { min-height: 280px; margin: 1.5rem 0; display: grid; place-items: center; border: 1px dashed var(--rule); color: var(--ink-2); font: 400 .75rem var(--mono); background: transparent; }
-.adslot::before { content: 'Advertisement'; }
 
 /* ---------- sources + faq ---------- */
 .sources h2, .faq h2 { font-size: 1.25rem; }

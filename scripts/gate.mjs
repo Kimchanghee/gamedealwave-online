@@ -26,15 +26,12 @@ if (!sitemapLocs.size) fail('sitemap', 'no sitemap locs found');
 for (const f of ['robots.txt', 'ads.txt', 'llms.txt', 'llms-full.txt', 'rss.xml', 'sitemap-index.xml', `${site.indexNowKey}.txt`]) if (!existsSync(join(DIST, f))) fail('site', `missing /${f}`);
 if (existsSync(join(DIST, 'ads.txt')) && !readFileSync(join(DIST, 'ads.txt'), 'utf8').includes('pub-4490818204529253')) fail('ads.txt', 'wrong publisher');
 
-// Ads gate: AdSense loader must be absent unless PUBLIC_ADS_ENABLED=true; verification meta and ads.txt stay regardless.
-{
-  const adsOn = process.env.PUBLIC_ADS_ENABLED === 'true';
-  for (const f of walk(DIST).filter((f) => f.endsWith('.html'))) {
-    const h = readFileSync(f, 'utf8');
-    const loader = /pagead2\.googlesyndication\.com\/pagead\/js\/adsbygoogle\.js/.test(h) || /class="adsbygoogle"/.test(h);
-    const rel = f.slice(DIST.length);
-    if (!adsOn && loader) fail(rel, 'AdSense loader/ad unit present while PUBLIC_ADS_ENABLED is not true');
-    if (adsOn && !/pagead2\.googlesyndication\.com\/pagead\/js\/adsbygoogle\.js\?client=ca-pub-4490818204529253/.test(h)) fail(rel, 'ads enabled but AdSense loader missing');
+// Ads gate (2026-12-13): AdSense was removed from the site entirely; no page may load the AdSense
+// script, carry the account meta or hold an ad unit. ads.txt is kept and checked above.
+for (const f of walk(DIST).filter((f) => f.endsWith('.html'))) {
+  const h = readFileSync(f, 'utf8');
+  if (/pagead2\.googlesyndication\.com\/pagead\/js\/adsbygoogle\.js|class="adsbygoogle"|google-adsense-account|class="adslot"/.test(h)) {
+    fail(f.slice(DIST.length), 'AdSense loader, meta or ad unit present');
   }
 }
 if (existsSync(join(DIST, 'robots.txt')) && /Disallow:\s*\/\s*$/m.test(readFileSync(join(DIST, 'robots.txt'), 'utf8'))) fail('robots.txt', 'blocks crawling');
@@ -60,7 +57,6 @@ for (const file of pages) {
   if (!doc.querySelector('meta[property="og:image"]')) fail(where, 'og:image missing');
   const ogImg = doc.querySelector('meta[property="og:image"]')?.getAttribute('content') ?? '';
   if (ogImg.startsWith(site.url) && !existsSync(join(DIST, ogImg.slice(site.url.length)))) fail(where, `og:image file missing ${ogImg}`);
-  if (!doc.querySelector('meta[name="google-adsense-account"]')) fail(where, 'adsense meta missing');
   if (!is404 && !sitemapLocs.has(`${site.url}${route}`)) fail(where, 'not in sitemap');
   const main = doc.querySelector('main');
   const visible = (main?.text ?? '').replace(/\s+/g, ' ');
