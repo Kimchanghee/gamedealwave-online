@@ -23,7 +23,12 @@ function walk(dir, out = []) {
 const sitemapXml = readdirSync(DIST).filter((f) => /^sitemap-\d+\.xml$/.test(f)).map((f) => readFileSync(join(DIST, f), 'utf8')).join('');
 const sitemapLocs = new Set([...sitemapXml.matchAll(/<loc>(.*?)<\/loc>/g)].map((m) => m[1]));
 if (!sitemapLocs.size) fail('sitemap', 'no sitemap locs found');
-for (const f of ['robots.txt', 'ads.txt', 'llms.txt', 'llms-full.txt', 'rss.xml', 'sitemap-index.xml', `${site.indexNowKey}.txt`]) if (!existsSync(join(DIST, f))) fail('site', `missing /${f}`);
+for (const f of ['robots.txt', 'ads.txt', 'llms.txt', 'llms-full.txt', 'rss.xml', 'sitemap-index.xml', '_redirects', `${site.indexNowKey}.txt`]) if (!existsSync(join(DIST, f))) fail('site', `missing /${f}`);
+// 2026-12-13: gamebeat 301 병합 매핑이 빌드 산출물에 그대로 들어갔는지 확인한다.
+if (existsSync(join(DIST, '_redirects'))) {
+  const { checkRedirects } = await import('./check-redirects.mjs');
+  for (const x of checkRedirects(readFileSync(join(DIST, '_redirects'), 'utf8'))) fail('_redirects', x);
+}
 // ads.txt 는 설정(monetization.json 의 adsenseClient)에서 생성된다. 광고가 꺼져 있으면 비어 있어야 한다.
 if (existsSync(join(DIST, 'ads.txt'))) {
   const content = readFileSync(join(DIST, 'ads.txt'), 'utf8');

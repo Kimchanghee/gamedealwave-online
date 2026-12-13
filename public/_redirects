@@ -1,0 +1,20 @@
+# 2026-12-13 제휴 전환계획: gamedealwave.online → gamebeat.online 301 병합.
+# Cloudflare Workers Static Assets 가 dist/_redirects 를 그대로 읽는다(규칙 2,000개 이하, 마지막 catch-all).
+# 근거: documents/2026-12-13-제휴-고전환-주제-전환계획.md §4-9. 콘솔·게임·기프트는 아마존 1~2%/0% 구간이라
+# gamebeat(헤드셋·의자·데스크 3%)로 합친다. 아래 10쪽은 1단계에서 gamebeat /picks/ 로 보내고,
+# 2단계에서 gamebeat 원고로 다시 쓴다(docs/301-merge-20261213.md 표).
+
+# --- 이관 대상 10쪽 (콘솔·게임 세팅 상위) ---
+/picks/ps-portal-remote-player-requirements-check/            https://gamebeat.online/picks/  301
+/picks/ps5-disc-drive-slim-pro-model-fit-pairing-check/       https://gamebeat.online/picks/  301
+/picks/ps5-media-remote-tv-ir-volume-battery-check/           https://gamebeat.online/picks/  301
+/picks/dualsense-edge-buying-checklist/                       https://gamebeat.online/picks/  301
+/picks/dualsense-charging-station-edge-two-controllers-check/ https://gamebeat.online/picks/  301
+/picks/xbox-wireless-controller-checklist/                    https://gamebeat.online/picks/  301
+/picks/switch2-pro-controller-switch1-compat-check/           https://gamebeat.online/picks/  301
+/picks/c50-1tb-xbox-expansion-vs-usb-play-check/              https://gamebeat.online/picks/  301
+/picks/seagate-1tb-xbox-card-series-x-s-only-check/           https://gamebeat.online/picks/  301
+/picks/8bitdo-usb-wireless-adapter-2-bluetooth-only-check/    https://gamebeat.online/picks/  301
+
+# --- 나머지 전부: gamebeat 홈 ---
+/*  https://gamebeat.online/  301
