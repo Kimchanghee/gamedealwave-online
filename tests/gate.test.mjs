@@ -48,10 +48,12 @@ test('with the issued Associates tag, links carry ?tag= and the Amazon statement
 });
 
 // 2026-12-13: AdSense was removed from the site entirely (loader, account meta and ad units),
-// so the layout, config and components must not carry any AdSense wiring. ads.txt is kept.
-test('no AdSense loader, account meta or ad slot is wired into the layout', () => {
+// 2026-12-13: 설정 기반 토글. monetization.json 의 adsenseClient 가 비어 있으면 광고 흔적 0건이어야 한다.
+test('AdSense stays off until adsenseClient is configured', () => {
   const cfg = readFileSync('src/site.config.ts', 'utf8');
-  assert.doesNotMatch(cfg, /adsEnabled|adsenseClient/);
+  assert.doesNotMatch(cfg, /adsEnabled/);
+  assert.match(cfg, /adsenseClient: env\.PUBLIC_ADSENSE_CLIENT \?\? \(monetization as any\)\.adsenseClient \?\? ''/);
+  assert.equal(JSON.parse(readFileSync('src/data/monetization.json', 'utf8')).adsenseClient, '');
   const layout = readFileSync('src/layouts/Base.astro', 'utf8');
-  assert.doesNotMatch(layout, /adsbygoogle|google-adsense-account|pagead2/);
+  assert.match(layout, /\{site\.adsenseClient && <meta name="google-adsense-account"/);
 });

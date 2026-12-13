@@ -24,14 +24,25 @@ const sitemapXml = readdirSync(DIST).filter((f) => /^sitemap-\d+\.xml$/.test(f))
 const sitemapLocs = new Set([...sitemapXml.matchAll(/<loc>(.*?)<\/loc>/g)].map((m) => m[1]));
 if (!sitemapLocs.size) fail('sitemap', 'no sitemap locs found');
 for (const f of ['robots.txt', 'ads.txt', 'llms.txt', 'llms-full.txt', 'rss.xml', 'sitemap-index.xml', `${site.indexNowKey}.txt`]) if (!existsSync(join(DIST, f))) fail('site', `missing /${f}`);
-if (existsSync(join(DIST, 'ads.txt')) && !readFileSync(join(DIST, 'ads.txt'), 'utf8').includes('pub-4490818204529253')) fail('ads.txt', 'wrong publisher');
+// ads.txt 는 설정(monetization.json 의 adsenseClient)에서 생성된다. 광고가 꺼져 있으면 비어 있어야 한다.
+if (existsSync(join(DIST, 'ads.txt'))) {
+  const content = readFileSync(join(DIST, 'ads.txt'), 'utf8');
+  const want = (/^(?:ca-)?(pub-\d{10,20})$/.exec(String(site.adsenseClient || '')) ?? [])[1];
+  if (want ? !content.includes(`google.com, ${want}, DIRECT, f08c47fec0942fa0`) : content.trim() !== '') fail('ads.txt', 'does not match adsenseClient');
+}
 
 // Ads gate (2026-12-13): AdSense was removed from the site entirely; no page may load the AdSense
 // script, carry the account meta or hold an ad unit. ads.txt is kept and checked above.
 for (const f of walk(DIST).filter((f) => f.endsWith('.html'))) {
   const h = readFileSync(f, 'utf8');
-  if (/pagead2\.googlesyndication\.com\/pagead\/js\/adsbygoogle\.js|class="adsbygoogle"|google-adsense-account|class="adslot"/.test(h)) {
-    fail(f.slice(DIST.length), 'AdSense loader, meta or ad unit present');
+  // 2026-12-13: 광고는 설정 기반 토글. adsenseClient 가 비면 흔적이 없어야 하고, 값이 있으면 메타·로더가 있어야 한다.
+  if (!site.adsenseClient) {
+    if (/pagead2\.googlesyndication\.com\/pagead\/js\/adsbygoogle\.js|class="adsbygoogle"|google-adsense-account|class="adslot"/.test(h)) {
+      fail(f.slice(DIST.length), 'AdSense trace present but adsenseClient is empty');
+    }
+  } else {
+    if (!h.includes(`name="google-adsense-account" content="${site.adsenseClient}"`)) fail(f.slice(DIST.length), 'adsenseClient set but account meta missing');
+    if (!h.includes(`pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${site.adsenseClient}`)) fail(f.slice(DIST.length), 'adsenseClient set but pagead2 loader missing');
   }
 }
 if (existsSync(join(DIST, 'robots.txt')) && /Disallow:\s*\/\s*$/m.test(readFileSync(join(DIST, 'robots.txt'), 'utf8'))) fail('robots.txt', 'blocks crawling');
@@ -68,7 +79,9 @@ for (const file of pages) {
   for (const s of doc.querySelectorAll('script[type="application/ld+json"]')) {
     let j; try { j = JSON.parse(s.innerHTML); } catch { fail(where, 'invalid JSON-LD'); continue; }
     for (const n of j['@graph'] ?? [j]) {
-      if (['Review', 'AggregateRating', 'Offer', 'Product'].includes(n['@type'])) fail(where, `forbidden LD type ${n['@type']}`);
+      // 상품·가격 주장 금지. Product 는 허용하되 offers/review/aggregateRating 같은 검증 불가한 주장은 금지한다.
+      if (['Review', 'AggregateRating', 'Offer'].includes(n['@type'])) fail(where, `forbidden LD type ${n['@type']}`);
+      if (n['@type'] === 'Product' && Object.keys(n).some((k) => ['offers', 'review', 'aggregateRating'].includes(k))) fail(where, 'Product LD carries an offers/review claim');
       if (n['@type'] === 'Article' && n.headline !== h1) fail(where, `LD headline != h1 (${n.headline} / ${h1})`);
       if (n['@type'] === 'FAQPage') for (const q of n.mainEntity) {
         if (!visible.includes(q.name)) fail(where, `FAQ question not visible: ${q.name}`);

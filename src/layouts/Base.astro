@@ -39,6 +39,11 @@ const consentRegions = ['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','
   <meta name="twitter:description" content={description} />
   <meta name="twitter:image" content={ogUrl} />
   {site.gscVerification && <meta name="google-site-verification" content={site.gscVerification} />}
+  {/* 새 애드센스(withchcompany) 코드: monetization.json 의 adsenseClient 가 비어 있으면 한 줄도 출력되지 않는다. */}
+  {site.adsenseClient && <meta name="google-adsense-account" content={site.adsenseClient} />}
+  {site.adsenseClient && (
+    <script is:inline async src={`https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${site.adsenseClient}`} crossorigin="anonymous"></script>
+  )}
   <script is:inline define:vars={{ regions: consentRegions }}>
     window.dataLayer = window.dataLayer || [];
     function gtag(){dataLayer.push(arguments);}

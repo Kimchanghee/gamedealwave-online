@@ -1,4 +1,5 @@
 import affiliatesConfig from './data/affiliates.json' with { type: 'json' };
+import monetization from './data/monetization.json' with { type: 'json' };
 import { AMAZON_STATEMENT, isActive, providerForHost as hostToProvider, amazonTagValue, hrefFor, disclosureText, type Programs } from './lib/affiliate-core.ts';
 // Single source of site identity + monetization wiring. Erasable TS only (also imported by Node scripts).
 // Merge both: astro.config (rehype link rewriting) sees process.env but an import.meta.env without PUBLIC_* values.
@@ -15,8 +16,12 @@ export const site = {
   description:
     'GameDealWave writes buying checklists for consoles, games, gift cards, storage and controllers, so you can tell whether a listing fits your console before you pay.',
   locale: 'en-US',
-  ga4Id: env.PUBLIC_GA4_ID ?? '',
-  gscVerification: env.PUBLIC_GSC_VERIFICATION ?? '',
+  // 아래 ID는 src/data/monetization.json(설정 파일)에 넣으면 head에 그대로 출력된다. 환경변수가 있으면 그쪽이 우선.
+  // 빈 문자열이면 아무것도 출력하지 않는다(광고 흔적 0건).
+  ga4Id: env.PUBLIC_GA4_ID ?? (monetization as any).ga4Id ?? '',
+  gscVerification: env.PUBLIC_GSC_VERIFICATION ?? (monetization as any).gscVerification ?? '',
+  /** 새 애드센스 계정(withchcompany)의 ca-pub-… 값. 비어 있으면 계정 메타·로더·광고단위가 모두 꺼진다. */
+  adsenseClient: env.PUBLIC_ADSENSE_CLIENT ?? (monetization as any).adsenseClient ?? '',
   naverVerification: '',
   contactEmail: 'contact@gamedealwave.online',
   // Amazon Associates (US). Not issued yet: '' => plain amazon.com product links, no tag, no Associates statement.

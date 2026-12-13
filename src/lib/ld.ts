@@ -41,6 +41,22 @@ export function article(o: { headline: string; description: string; path: string
   };
 }
 
+/**
+ * 상품 글의 Product 노드. 가격·별점·재고는 주장하지 않으므로 offers/review 는 넣지 않는다.
+ * 이름·이미지·설명·정준 URL 만 적는다.
+ */
+export function product(o: { name?: string; optionDetail?: string; path: string; image: string }) {
+  if (!o.name) return null;
+  return {
+    '@type': 'Product',
+    name: o.name,
+    ...(o.optionDetail ? { description: `${o.name} · ${o.optionDetail}` } : {}),
+    image: `${site.url}${o.image}`,
+    url: `${site.url}${o.path}`,
+    isPartOf: { '@id': WEBSITE_ID },
+  };
+}
+
 export function faqPage(faq: { q: string; a: string }[]) {
   return {
     '@type': 'FAQPage',

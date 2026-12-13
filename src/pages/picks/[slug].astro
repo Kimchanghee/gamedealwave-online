@@ -6,7 +6,7 @@ import ProductCard from '../../components/ProductCard.astro';
 import Sources from '../../components/Sources.astro';
 import Faq from '../../components/Faq.astro';
 import { site, disclosureFor } from '../../site.config.ts';
-import { graph, organization, breadcrumb, article, faqPage } from '../../lib/ld.ts';
+import { graph, organization, breadcrumb, article, product, faqPage } from '../../lib/ld.ts';
 
 export async function getStaticPaths() {
   const posts = await getCollection('posts');
@@ -20,6 +20,8 @@ const path = `/picks/${d.slug}/`;
 const cover = d.images.find((i) => i.role === 'cover') ?? d.images[0];
 const crumbs = [{ name: 'Home', path: '/' }, { name: 'Picks', path: '/picks/' }, { name: d.title, path }];
 const nodes: object[] = [organization(), breadcrumb(crumbs), article({ headline: d.title, description: d.description, path, published: d.published, modified: d.updated, image: cover.src })];
+const prodLd = product({ name: d.product?.name, optionDetail: d.product?.optionDetail, path, image: cover.src });
+if (prodLd) nodes.push(prodLd);
 if (d.faq.length) nodes.push(faqPage(d.faq));
 ---
 <Base title={d.seoTitle ?? d.title} description={d.description} path={path} ld={graph(...nodes)} ogImage={`/og/picks/${d.slug}.png`} ogType="article">
