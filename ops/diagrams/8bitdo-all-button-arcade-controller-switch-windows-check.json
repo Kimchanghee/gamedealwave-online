@@ -1,0 +1,30 @@
+{
+ "images": [
+  {
+   "file": "cover.png",
+   "kind": "columns",
+   "kicker": "GAMEDEALWAVE / BUYING CHECK",
+   "title": "Arcade pad: three ways to connect",
+   "columns": [
+    {
+     "title": "Listed by 8BitDo",
+     "accent": true,
+     "items": [
+      "2.4G for Windows",
+      "Bluetooth for Switch",
+      "Wired for both"
+     ]
+    },
+    {
+     "title": "Check first",
+     "items": [
+      "No PlayStation or Xbox",
+      "301 x 201mm desk space",
+      "Leverless button layout"
+     ]
+    }
+   ],
+   "foot": "8BitDo page, read 2026-12-13 · GameDealWave diagram"
+  }
+ ]
+}

@@ -844,6 +844,25 @@
       "owner": "claude",
       "creatorSessionId": "claude-cli:20261211-1300",
       "productTier": "buy-now"
+    },
+    {
+      "slug": "8bitdo-all-button-arcade-controller-switch-windows-check",
+      "program": "amazon",
+      "product": "8BitDo All-Button Arcade Controller, N Edition",
+      "variant": "For Switch and Windows / N Edition",
+      "asin": "B0F7R4XTQX",
+      "source": "https://www.8bitdo.com/arcade-controller/",
+      "file": "ops/queue/8bitdo-all-button-arcade-controller-switch-windows-check.md",
+      "image": "ops/queue/images/8bitdo-all-button-arcade-controller-switch-windows-check/cover.png",
+      "imageRights": "own diagram",
+      "factsObserved": "2026-12-13T13:20:00+09:00/2026-12-13T13:25:00+09:00",
+      "published": false,
+      "linkPending": false,
+      "programEnabled": true,
+      "slot": "20261213-1300-shop",
+      "owner": "claude",
+      "creatorSessionId": "claude-cli:20261213-1300",
+      "productTier": "buy-now"
     }
   ],
   "blocked": [
