@@ -54,6 +54,8 @@ const consentRegions = ['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','
   {site.ga4Id && <script async src={`https://www.googletagmanager.com/gtag/js?id=${site.ga4Id}`}></script>}
   {site.ga4Id && <script is:inline define:vars={{ id: site.ga4Id }}>gtag('js', new Date()); gtag('config', id);</script>}
   <script type="application/ld+json" set:html={ld} />
+  {/* Meta 픽셀(광고 측정): 페이지뷰 1회 + 제휴 링크 클릭. public/meta-pixel.js — 픽셀 ID가 비면 스스로 아무것도 하지 않는다. */}
+  <script is:inline src="/meta-pixel.js"></script>
 </head>
 <body data-affiliate={isAffiliateMode() ? 'on' : 'off'}>
   <a class="skip" href="#main">Skip to content</a>
