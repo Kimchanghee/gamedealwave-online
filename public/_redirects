@@ -4,6 +4,12 @@
 # gamebeat(헤드셋·의자·데스크 3%)로 합친다. 아래 10쪽은 1단계에서 gamebeat /picks/ 로 보내고,
 # 2단계에서 gamebeat 원고로 다시 쓴다(docs/301-merge-20261213.md 표).
 
+# --- 301 예외: IndexNow 키와 사이트맵은 자기 도메인에서 그대로 준다(첫 규칙 우선, 200 = 같은 파일). ---
+# 키가 gamebeat HTML 로 넘어가 IndexNow 가 key-unreachable 로 실패했다(2026-12-14~24). 사이트맵은 옛 주소의 301 을 검색엔진이 다시 읽게 한다.
+/ca4c78e1dd12f2678364a05ecfa37e33.txt  /ca4c78e1dd12f2678364a05ecfa37e33.txt  200
+/sitemap-index.xml  /sitemap-index.xml  200
+/sitemap-0.xml      /sitemap-0.xml      200
+
 # --- 이관 대상 10쪽 (콘솔·게임 세팅 상위) ---
 /picks/ps-portal-remote-player-requirements-check/            https://gamebeat.online/picks/  301
 /picks/ps5-disc-drive-slim-pro-model-fit-pairing-check/       https://gamebeat.online/picks/  301

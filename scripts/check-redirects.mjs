@@ -20,6 +20,9 @@ export const MOVE_SLUGS = [
   '8bitdo-usb-wireless-adapter-2-bluetooth-only-check',
 ];
 
+/** 301 하지 않고 자기 도메인에서 그대로 주는 파일(IndexNow 키·사이트맵). from === to, 200 이어야 한다. */
+export const KEEP_PATHS = ['/ca4c78e1dd12f2678364a05ecfa37e33.txt', '/sitemap-index.xml', '/sitemap-0.xml'];
+
 export function parseRedirects(text) {
   return String(text)
     .split(/\r?\n/)
@@ -38,7 +41,9 @@ export function checkRedirects(text, { slugs = MOVE_SLUGS, contentDir = 'src/con
   const last = rules[rules.length - 1];
   if (last.from !== CATCH_ALL) p.push('catch-all-not-last');
   if (rules.filter((r) => r.from === CATCH_ALL).length !== 1) p.push('catch-all-count');
+  for (const k of KEEP_PATHS) if (!rules.some((r) => r.from === k && r.to === k && r.status === 200)) p.push('missing-keep:' + k);
   for (const r of rules) {
+    if (KEEP_PATHS.includes(r.from) && r.to === r.from && r.status === 200 && !r.extra.length) continue;
     if (![301, 302, 303, 307, 308].includes(r.status)) p.push('bad-status:' + r.raw);
     if (!/^https:\/\//.test(r.to)) p.push('not-https:' + r.from);
     if (r.to.includes('gamedealwave.online')) p.push('redirect-loop:' + r.from);
